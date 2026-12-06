@@ -1,0 +1,5 @@
+build/
+counter_wave.vcd
+*.vvp
+waves.shm/
+xcelium.d/
